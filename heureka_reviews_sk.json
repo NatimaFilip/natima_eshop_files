@@ -3,6 +3,108 @@
     "review": [
       {
         "rating_id": {
+          "_text": "239407079"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1795841821"
+        },
+        "unix_timestamp": {
+          "_text": "1796395435"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Rýchle doručenie\nStarostlivo zabalené\nTovar zodpovedal popisu\nVýhodná cena"
+        },
+        "order_id": {
+          "_text": "226028618"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "239345869"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1795780441"
+        },
+        "unix_timestamp": {
+          "_text": "1796370819"
+        },
+        "total_rating": {
+          "_text": "4.5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "transport_quality": {
+          "_text": "4"
+        },
+        "communication": {
+          "_text": "4.5"
+        },
+        "pros": {
+          "_cdata": "Rýchle doručenie\nStarostlivo zabalené"
+        },
+        "order_id": {
+          "_text": "226028578"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "239394840"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1795812136"
+        },
+        "unix_timestamp": {
+          "_text": "1796370324"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "4"
+        },
+        "transport_quality": {
+          "_text": "4"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Rýchle doručenie"
+        },
+        "order_id": {
+          "_text": "226028608"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "239253623"
         },
         "source": {
@@ -1755,120 +1857,6 @@
         },
         "order_id": {
           "_text": "226024646"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "235369261"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1791286873"
-        },
-        "unix_timestamp": {
-          "_text": "1791870060"
-        },
-        "total_rating": {
-          "_text": "4.5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Velmi rychle dorucenie do 24 hodin"
-        },
-        "cons": {
-          "_cdata": "Malo produktov od Natima pre deti"
-        },
-        "reaction": {
-          "_cdata": "Dobrý deň,\r\n\r\nďakujeme za Vaše hodnotenie! Sme radi, že ste boli spokojný s rýchlosťou doručenia. \r\n\r\nČo sa týka ponuky produktov pre deti, nie sme si úplne istí, čo presne máte na mysli. Na našom e-shope nájdete priamo kategóriu „Pre deti“, kde ponúkame široký výber produktov od rôznych značiek.\r\n\r\nAk máte na mysli konkrétne našu značku Natios, v jej sortimente nájdete napríklad detské multivitamíny, horčík, vitamín D3 či omega-3. Ponuka je zatiaľ menšia, ale naďalej pracujeme na jej rozširovaní.\r\n\r\nPrajeme Vám pekný deň,\r\nza tím Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "226024666"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "235173298"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1791016591"
-        },
-        "unix_timestamp": {
-          "_text": "1791615805"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Spoľahlivý obchod a rýchle dodanie tovaru"
-        },
-        "reaction": {
-          "_cdata": "Dobrý deň,\r\n\r\nďakujeme za Vašu pozitívnu spätnú väzbu, veľmi nás to teší. Sme radi, že ste boli spokojná s rýchlosťou nášho doručenia. Vaša spokojnosť je pre nás najvyššou prioritou.\r\n\r\nPrajeme Vám pekný deň,\r\nza tím Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "226024449"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "234759952"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1790365118"
-        },
-        "unix_timestamp": {
-          "_text": "1791367765"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "pickup_time": {
-          "_text": "5"
-        },
-        "pickup_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "summary": {
-          "_cdata": "Rýchle objednanie aj dodanie,spokojnosť."
-        },
-        "reaction": {
-          "_cdata": "Dobrý deň,\r\n\r\nveľmi si ceníme Vašu pozitívnu spätnú väzbu. Spokojnosť zákazníkov je našou najvyššou prioritou. Tešíme sa na Vaše ďalšie objednávky.\r\n\r\nPrajeme Vám pekný deň,\r\nza tím Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "226023920"
         }
       }
     ]
