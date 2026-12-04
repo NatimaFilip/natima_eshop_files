@@ -3,6 +3,38 @@
     "review": [
       {
         "rating_id": {
+          "_text": "239337110"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1795775299"
+        },
+        "unix_timestamp": {
+          "_text": "1796400073"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "4.5"
+        },
+        "communication": {
+          "_text": "4.5"
+        },
+        "pros": {
+          "_cdata": "Tovar dorazil rýchlo\nDobrá komunikácia\nDobré ceny\nSpoľahlivý obchod"
+        },
+        "order_id": {
+          "_text": "226028573"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "239407079"
         },
         "source": {
@@ -1819,44 +1851,6 @@
         },
         "order_id": {
           "_text": "226024623"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "235351415"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1791272842"
-        },
-        "unix_timestamp": {
-          "_text": "1791874738"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Veľmi rýchlo dodali tovar."
-        },
-        "reaction": {
-          "_cdata": "Dobrý deň,\r\n\r\nďakujeme za Vašu pozitívnu spätnú väzbu, veľmi nás to teší. Sme radi, že ste boli spokojná s rýchlosťou nášho doručenia. Vaša spokojnosť je pre nás najvyššou prioritou.\r\n\r\nPrajeme Vám pekný deň,\r\nza tím Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "226024646"
         }
       }
     ]
