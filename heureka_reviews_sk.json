@@ -3,6 +3,44 @@
     "review": [
       {
         "rating_id": {
+          "_text": "239540004"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1795967777"
+        },
+        "unix_timestamp": {
+          "_text": "1796563146"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Rýchle doručenie\nDobrá komunikácia\nStarostlivo zabalené\nVýhodná cena\nŠiroký výber tovaru\nTovar zodpovedal popisu"
+        },
+        "summary": {
+          "_cdata": "Stále som spokojná so službami, ešte ma nesklamali"
+        },
+        "order_id": {
+          "_text": "226028690"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "239446448"
         },
         "source": {
@@ -1810,44 +1848,6 @@
         },
         "order_id": {
           "_text": "226024964"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "235443800"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1791376663"
-        },
-        "unix_timestamp": {
-          "_text": "1791961747"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Rychlé a dobrá cena"
-        },
-        "reaction": {
-          "_cdata": "Dobrý deň,\r\n\r\nveľmi si ceníme Vašu pozitívnu spätnú väzbu. Spokojnosť zákazníkov je našou najvyššou prioritou. Tešíme sa na Vaše ďalšie objednávky.\r\n\r\nPrajeme Vám pekný deň,\r\nza tím Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "226024765"
         }
       }
     ]
