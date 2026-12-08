@@ -3,6 +3,41 @@
     "review": [
       {
         "rating_id": {
+          "_text": "966866650"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1795986058"
+        },
+        "unix_timestamp": {
+          "_text": "1796723189"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Zboží dorazilo rychle\nPečlivě zabaleno\nDobrá komunikace\nDobré ceny"
+        },
+        "order_id": {
+          "_text": "126086305"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "966573570"
         },
         "source": {
@@ -1798,44 +1833,6 @@
         },
         "order_id": {
           "_text": "126082527"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "960837255"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1794328087"
-        },
-        "unix_timestamp": {
-          "_text": "1794995327"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "summary": {
-          "_cdata": "Rychlé dodání. Jsem zatím spokojená."
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši pozitivní zpětnou vazbu, moc nás potěšila. Jsme rádi, že jste byla spokojená s rychlostí našeho doručení. Vaše spokojenost je pro nás na prvním místě.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126082574"
         }
       }
     ]
