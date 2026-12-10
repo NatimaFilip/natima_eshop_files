@@ -3,6 +3,41 @@
     "review": [
       {
         "rating_id": {
+          "_text": "239982989"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796317349"
+        },
+        "unix_timestamp": {
+          "_text": "1796886210"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "summary": {
+          "_cdata": "S nákupom som spokojná.."
+        },
+        "order_id": {
+          "_text": "226028985"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "239840669"
         },
         "source": {
@@ -1774,44 +1809,6 @@
         },
         "order_id": {
           "_text": "226026243"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "236727987"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1793011046"
-        },
-        "unix_timestamp": {
-          "_text": "1793612116"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "pickup_time": {
-          "_text": "5"
-        },
-        "pickup_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "summary": {
-          "_cdata": "zatiaľ mám iba jednu skúsenosť a som spokojná."
-        },
-        "reaction": {
-          "_cdata": "Dobrý deň,\r\n\r\nveľmi si ceníme Vašu pozitívnu spätnú väzbu. Spokojnosť zákazníkov je našou najvyššou prioritou. Tešíme sa na Vaše ďalšie objednávky.\r\n\r\nPrajeme Vám pekný deň,\r\nza tím Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "226026195"
         }
       }
     ]
