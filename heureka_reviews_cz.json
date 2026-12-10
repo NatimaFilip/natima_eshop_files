@@ -3,6 +3,210 @@
     "review": [
       {
         "rating_id": {
+          "_text": "968390556"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796329570"
+        },
+        "unix_timestamp": {
+          "_text": "1796927358"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "pickup_time": {
+          "_text": "5"
+        },
+        "pickup_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Rychle připraveno k vyzvednutí\nok"
+        },
+        "summary": {
+          "_cdata": "ok"
+        },
+        "order_id": {
+          "_text": "126087086"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "968356731"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796323654"
+        },
+        "unix_timestamp": {
+          "_text": "1796918620"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "pickup_time": {
+          "_text": "5"
+        },
+        "pickup_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Rychle připraveno k vyzvednutí\nDobrá komunikace\nPohodlné výdejní místo\nOchotný personál na výdejně\nDobré ceny\nŠiroký výběr zboží\nZboží odpovídalo popisu\nSpolehlivý obchod\nInformace o stavu objednávky\nPřehledný e-shop"
+        },
+        "order_id": {
+          "_text": "126087066"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "968153622"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796289314"
+        },
+        "unix_timestamp": {
+          "_text": "1796917494"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "pickup_time": {
+          "_text": "5"
+        },
+        "pickup_quality": {
+          "_text": "4.5"
+        },
+        "communication": {
+          "_text": "4.5"
+        },
+        "pros": {
+          "_cdata": "Rychle připraveno k vyzvednutí"
+        },
+        "order_id": {
+          "_text": "126086964"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "967899531"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796219471"
+        },
+        "unix_timestamp": {
+          "_text": "1796914460"
+        },
+        "total_rating": {
+          "_text": "3.5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "communication": {
+          "_text": "3"
+        },
+        "pros": {
+          "_cdata": "Zboží odpovídalo popisu"
+        },
+        "order_id": {
+          "_text": "126086851"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "967534245"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796133865"
+        },
+        "unix_timestamp": {
+          "_text": "1796900586"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Dobrá komunikace"
+        },
+        "order_id": {
+          "_text": "126086659"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "967144195"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796050893"
+        },
+        "unix_timestamp": {
+          "_text": "1796878375"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "pickup_time": {
+          "_text": "5"
+        },
+        "pickup_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Rychle připraveno k vyzvednutí"
+        },
+        "order_id": {
+          "_text": "126086455"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "966866650"
         },
         "source": {
@@ -1620,219 +1824,6 @@
         },
         "order_id": {
           "_text": "126083655"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "962129040"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1794733608"
-        },
-        "unix_timestamp": {
-          "_text": "1795345356"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Rychlost"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši pozitivní zpětnou vazbu, moc nás potěšila. Jsme rádi, že jste byla spokojená s rychlostí našeho doručení. Vaše spokojenost je pro nás na prvním místě.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126083447"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "961934696"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1794655953"
-        },
-        "unix_timestamp": {
-          "_text": "1795257907"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Rychlé vyřízení"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši pozitivní zpětnou vazbu, moc nás potěšila. Jsme rádi, že jste byla spokojená s rychlostí našeho doručení. Vaše spokojenost je pro nás na prvním místě.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126083331"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "961584317"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1794538797"
-        },
-        "unix_timestamp": {
-          "_text": "1795195338"
-        },
-        "total_rating": {
-          "_text": "0.5"
-        },
-        "recommends": {
-          "_text": "0"
-        },
-        "summary": {
-          "_cdata": "Spíše upozornim na druhou položku objednávky. Optimized Fucoidan fi Life extension. Balení obsahuje 60 kapslí. Datum spotřeby 11/2026. Číslo výrobní šarže M24348B04  potvrzuje rok výroby 2024. Tedy i při vyšším dávkování 2 kapsle denně nelze spotřebovat do konce 11/2026. Při objednávání jsem nebyl upozorněn  na procházející produkt. Domníval jsem se, že v dnešní době zajištění IT, QR,.. načítání při expedici toto není možné. Nejedná se o kovovýrobek, aby mě datum tolik neznepokojilo. Hodnocení eshopu na intenetu zde evidentně selhalo. U firmy Natima dále nakupovat nebudu ani ji nedoporoučím."
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši recenzi a za podrobný popis, bereme ho vážně. Rozumíme Vašemu zklamání. U balení Life Extension Optimized Fucoidan s 60 kapslemi a datem spotřeby 11/2026 je zbývající doba na spotřebu při doporučeném dávkování skutečně krátká a na to jsme Vás měli při objednávce upozornit. Mrzí nás, že se tak nestalo, a omlouváme se.\r\n\r\nPrávě kvůli krátké expiraci tento produkt z nabídky stahujeme a balení s delší trvanlivostí už nemáme. Ozvali jsme se Vám e-mailem a reklamaci vyřešíme vrácením plné částky za tuto položku. Děkujeme, že jste nás na to upozornil, zpětná vazba, jako je ta Vaše, nám pomáhá, aby se podobná situace neopakovala. Budeme rádi, když nám někdy dáte příležitost udělat na Vás lepší dojem.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126083143"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "961409568"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1794487296"
-        },
-        "unix_timestamp": {
-          "_text": "1795130157"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Ceny\nAkce\nVelký výběr \nRychlost vyřízení objednávky"
-        },
-        "summary": {
-          "_cdata": "Doporučuji. Najdu zde vše, co potřebuji."
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši pozitivní zpětnou vazbu, moc nás potěšilo, že jste spokojená s našimi produkty a službami. Naše největší priorita je Vaše spokojenost. \r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126083024"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "961323054"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1794471415"
-        },
-        "unix_timestamp": {
-          "_text": "1795073512"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Zboží dorazilo rychle\nPečlivě zabaleno"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nvelice si vážíme Vaší pozitivní zpětné vazby. Spokojenost našich zákazníků je pro nás nejvyšší prioritou. Těšíme se na Vaše další objednávky.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126082970"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "960766838"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1794314985"
-        },
-        "unix_timestamp": {
-          "_text": "1795023943"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "pros": {
-          "_cdata": "Zboží dorazilo rychle\nDobrá komunikace\nDobré ceny\nŠiroký výběr zboží\nSpolehlivý obchod\nDárek k objednávce :)"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nvelice si vážíme Vaší pozitivní zpětné vazby. Spokojenost našich zákazníků je pro nás nejvyšší prioritou. Těšíme se na Vaše další objednávky.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126082527"
         }
       }
     ]
