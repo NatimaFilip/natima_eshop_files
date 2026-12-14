@@ -3,6 +3,114 @@
     "review": [
       {
         "rating_id": {
+          "_text": "969757117"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796678648"
+        },
+        "unix_timestamp": {
+          "_text": "1797241461"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Pečlivě zabaleno\nRychlé dodání\nZboží odpovídalo popisu"
+        },
+        "summary": {
+          "_cdata": "Takhle pečlivě zabalená každá lahvička šamponu zvlášť jsem ještě neviděla. Chválím!"
+        },
+        "order_id": {
+          "_text": "126087862"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "969417666"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796629813"
+        },
+        "unix_timestamp": {
+          "_text": "1797233800"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Zboží dorazilo rychle"
+        },
+        "order_id": {
+          "_text": "126087623"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "969452573"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796635028"
+        },
+        "unix_timestamp": {
+          "_text": "1797232680"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Rychlé dodání\nDobrá komunikace\nPečlivě zabaleno"
+        },
+        "order_id": {
+          "_text": "126087654"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "968956481"
         },
         "source": {
@@ -1695,117 +1803,6 @@
         },
         "order_id": {
           "_text": "126084568"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "963736646"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1795160893"
-        },
-        "unix_timestamp": {
-          "_text": "1795770241"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Zboží dorazilo rychle\nDobrá komunikace\nPečlivě zabaleno\nDobré ceny\nŠiroký výběr zboží"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši pozitivní zpětnou vazbu, moc nás potěšilo, že jste spokojený s našimi produkty a službami. Naše největší priorita je Vaše spokojenost. \r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126084480"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "963327846"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1795028615"
-        },
-        "unix_timestamp": {
-          "_text": "1795634160"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Zboží dorazilo rychle\nDobrá komunikace\nPečlivě zabaleno\nDobré ceny\nŠiroký výběr zboží\nZboží odpovídalo popisu\nSpolehlivý obchod\nInformace o stavu objednávky\nPřehledný e-shop"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nvelice si vážíme Vaší pozitivní zpětné vazby. Spokojenost našich zákazníků je pro nás nejvyšší prioritou. Těšíme se na Vaše další objednávky.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126084227"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "963196578"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1795005875"
-        },
-        "unix_timestamp": {
-          "_text": "1795594792"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Zboží dorazilo rychle"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši pozitivní zpětnou vazbu, moc nás potěšila. Jsme rádi, že jste byla spokojená s rychlostí našeho doručení. Vaše spokojenost je pro nás na prvním místě.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126084150"
         }
       }
     ]
