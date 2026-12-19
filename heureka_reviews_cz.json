@@ -3,6 +3,149 @@
     "review": [
       {
         "rating_id": {
+          "_text": "971778970"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1797103968"
+        },
+        "unix_timestamp": {
+          "_text": "1797672112"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Zboží dorazilo rychle\nDobrá komunikace"
+        },
+        "order_id": {
+          "_text": "126089259"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "971743812"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1797097857"
+        },
+        "unix_timestamp": {
+          "_text": "1797667090"
+        },
+        "total_rating": {
+          "_text": "4"
+        },
+        "recommends": {
+          "_text": "0"
+        },
+        "pickup_time": {
+          "_text": "5"
+        },
+        "pickup_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "cons": {
+          "_cdata": "Skryté poplatky\nNa heuréka nižší cena než pak v eshopu."
+        },
+        "summary": {
+          "_cdata": "Na heuréka nižší cena než na eshopu."
+        },
+        "order_id": {
+          "_text": "126089231"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "971417011"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1797013867"
+        },
+        "unix_timestamp": {
+          "_text": "1797613551"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Dobrá komunikace\nZboží dorazilo rychle\nDobré ceny\nŠiroký výběr zboží"
+        },
+        "cons": {
+          "_cdata": "nejsou"
+        },
+        "order_id": {
+          "_text": "126089007"
+        }
+      },
+      {
+        "rating_id": {
+          "_text": "971231327"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1796986547"
+        },
+        "unix_timestamp": {
+          "_text": "1797606621"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Rychlé dodání\nDobrá komunikace\nVýhodná cena\nPečlivě zabaleno"
+        },
+        "order_id": {
+          "_text": "126088903"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "970432264"
         },
         "source": {
@@ -1762,161 +1905,6 @@
         },
         "order_id": {
           "_text": "126085472"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "965045062"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1795530981"
-        },
-        "unix_timestamp": {
-          "_text": "1796135299"
-        },
-        "total_rating": {
-          "_text": "3.5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "pickup_time": {
-          "_text": "4"
-        },
-        "pickup_quality": {
-          "_text": "3.5"
-        },
-        "communication": {
-          "_text": "3.5"
-        },
-        "pros": {
-          "_cdata": "Rychle připraveno k vyzvednutí\nVýhodná cena\nVše proběhlo bez problémů"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nvelice si vážíme Vaší pozitivní zpětné vazby. Spokojenost našich zákazníků je pro nás nejvyšší prioritou. Těšíme se na Vaše další objednávky.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126085386"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "964642098"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1795439720"
-        },
-        "unix_timestamp": {
-          "_text": "1796036204"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "pickup_time": {
-          "_text": "5"
-        },
-        "pickup_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Rychle připraveno k vyzvednutí\nPohodlné výdejní místo"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nvelice si vážíme Vaší pozitivní zpětné vazby. Spokojenost našich zákazníků je pro nás nejvyšší prioritou. Těšíme se na Vaše další objednávky.\r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126085107"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "964603201"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1795434112"
-        },
-        "unix_timestamp": {
-          "_text": "1796028705"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Rychlé dodání\nDobrá komunikace\nPečlivě zabaleno\nŠiroký výběr zboží"
-        },
-        "summary": {
-          "_cdata": "Vše se povedlo"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši pozitivní zpětnou vazbu, moc nás potěšilo, že jste spokojený s našimi produkty a službami. Naše největší priorita je Vaše spokojenost. \r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126085067"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "964638963"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1795439278"
-        },
-        "unix_timestamp": {
-          "_text": "1796026515"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "delivery_time": {
-          "_text": "5"
-        },
-        "transport_quality": {
-          "_text": "5"
-        },
-        "communication": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Zboží dorazilo rychle\nDobrá komunikace\nPečlivě zabaleno\nDobré ceny\nŠiroký výběr zboží\nZboží odpovídalo popisu"
-        },
-        "reaction": {
-          "_cdata": "Dobrý den,\r\n\r\nděkujeme za Vaši pozitivní zpětnou vazbu, moc nás potěšilo, že jste spokojená s našimi produkty a službami. Naše největší priorita je Vaše spokojenost. \r\n\r\nPřejeme Vám krásný den,\r\nza tým Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "126085105"
         }
       }
     ]
