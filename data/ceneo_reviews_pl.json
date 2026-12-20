@@ -6,6 +6,14 @@
           "_text": "5"
         },
         "summary": {
+          "_cdata": "Szybka realizacja, towar dobrze zabezpieczony"
+        }
+      },
+      {
+        "total_rating": {
+          "_text": "5"
+        },
+        "summary": {
           "_cdata": "Zawsze na czas, pełna profeska"
         }
       },
@@ -119,22 +127,6 @@
         },
         "summary": {
           "_cdata": "Wszystko bardzo szybko."
-        }
-      },
-      {
-        "total_rating": {
-          "_text": "5"
-        },
-        "summary": {
-          "_cdata": "Super produkty, świetna obsługa zawsze miło i przyjemnie."
-        }
-      },
-      {
-        "total_rating": {
-          "_text": "5"
-        },
-        "summary": {
-          "_cdata": "Jak zawsze idealna dostawa."
         }
       }
     ]
