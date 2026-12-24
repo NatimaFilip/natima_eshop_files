@@ -3,6 +3,41 @@
     "review": [
       {
         "rating_id": {
+          "_text": "241647928"
+        },
+        "source": {
+          "_text": "regular"
+        },
+        "ordered": {
+          "_text": "1797541229"
+        },
+        "unix_timestamp": {
+          "_text": "1798127258"
+        },
+        "total_rating": {
+          "_text": "5"
+        },
+        "recommends": {
+          "_text": "1"
+        },
+        "delivery_time": {
+          "_text": "5"
+        },
+        "transport_quality": {
+          "_text": "5"
+        },
+        "communication": {
+          "_text": "5"
+        },
+        "pros": {
+          "_cdata": "Tovar dorazil rýchlo\nStarostlivo zabalené\nDobré ceny\nDobrá komunikácia"
+        },
+        "order_id": {
+          "_text": "226030321"
+        }
+      },
+      {
+        "rating_id": {
           "_text": "241578133"
         },
         "source": {
@@ -1834,41 +1869,6 @@
         },
         "order_id": {
           "_text": "226028375"
-        }
-      },
-      {
-        "rating_id": {
-          "_text": "238455047"
-        },
-        "source": {
-          "_text": "regular"
-        },
-        "ordered": {
-          "_text": "1794913254"
-        },
-        "unix_timestamp": {
-          "_text": "1796133532"
-        },
-        "total_rating": {
-          "_text": "5"
-        },
-        "recommends": {
-          "_text": "1"
-        },
-        "pickup_time": {
-          "_text": "5"
-        },
-        "pickup_quality": {
-          "_text": "5"
-        },
-        "pros": {
-          "_cdata": "Rýchlo pripravené na vyzdvihnutie\nPohodlné výdajné miesto\nVýhodná cena\nŠiroký výber tovaru\nDobrá komunikácia"
-        },
-        "reaction": {
-          "_cdata": "Dobrý deň,\r\n\r\nveľmi si ceníme Vašu pozitívnu spätnú väzbu. Spokojnosť zákazníkov je našou najvyššou prioritou. Tešíme sa na Vaše ďalšie objednávky.\r\n\r\nPrajeme Vám pekný deň,\r\nza tím Natima, Kateřina."
-        },
-        "order_id": {
-          "_text": "226027790"
         }
       }
     ]
